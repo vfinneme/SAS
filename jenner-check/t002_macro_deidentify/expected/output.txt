@@ -1,0 +1,29 @@
+                                          Searching for Possible ID Variables
+
+                                          Searching for Possible AGE Variables
+
+                                         Searching for Possible Date Variables
+
+                                         Searching for Possible Date Variables
+
+                                        Searching for Other Variables to Remove
+
+                                          Searching for Possible ID Variables
+
+                                          Searching for Possible AGE Variables
+
+                                         Searching for Possible Date Variables
+
+                                         Searching for Possible Date Variables
+
+                                        Searching for Other Variables to Remove
+
+                 Deidentified VS: USUBJID replaced with RANDID, VSDT replaced with VSDY, VSDTM dropped
+
+  Obs  Vital Signs Test Short Name  Numeric Result/Finding in Standard Units  Randomization Identifier  Pooled Age Group 1
+    1  SYSBP                                                             118  RND0001                   <65
+    2  DIABP                                                              76  RND0001                   <65
+    3  SYSBP                                                             132  RND0002                   >=65
+    4  SYSBP                                                             121  RND0003                   <65
+
+

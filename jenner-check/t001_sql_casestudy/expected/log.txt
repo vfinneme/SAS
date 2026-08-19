@@ -1,0 +1,55 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option VALIDVARNAME changed to V7.
+NOTE: DATA claimsraw
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote claimsraw (12 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA enplanement2017
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote enplanement2017 (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA boarding2013_2016
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote boarding2013_2016 (24 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table Claims_Cleaned created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: View claims_summary created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table ClaimsbyAirport created.
+NOTE: PROC SQL statement used.
+NOTE: Option TITLE changed to Claims Per Year.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Claims in HI.
+NOTE: Option TITLE2 changed to Claims Frequency.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE2 changed to Cost Analysis.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=ClaimsbyAirport
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+

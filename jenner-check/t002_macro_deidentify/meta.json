@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_deidentify",
+  "source_file": "deidentify.sas",
+  "source_blob_sha": "ba09e00d895d394c70a0e39374c0ad1fbe5bee94",
+  "source_commit": "5c289f55c57923ffb55c4f3fe74cae9bc1b46446",
+  "notes": "deidentify.sas ships only the %deidentify macro definition (a training-exercise CDISC/SDTM+ deidentification utility) with no caller and no sample data in the repo. The macro's own header lists seven utility macros it depends on (%auditloc %dataexst %nobs %paramreq %permset %pgmsrc %varexst) from an external framework not included here. This bundle supplies minimal working stand-ins for those seven utilities (so the macro's own control flow -- dictionary.columns lookups, USUBJID merge, day-variable calculation, drop-list construction -- runs for real, not stubbed out), a small mock ADSL + one CDISC-shaped VS (vitals) domain dataset, and calls %deidentify with INLIB=/OUTLIB=/RANDVAR=/AGEGRVAR=/ADSLDATA= exactly as the macro's own header documents. The macro body itself is copied byte-for-byte from the repo. ADSLDATA= (a documented optional override parameter) is supplied explicitly to select the ADSL key source directly, rather than relying on the macro's own dictionary.tables auto-detection of which dataset is named ADSL."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sql_casestudy",
+  "source_file": "sql_casestudy.sas",
+  "source_blob_sha": "a24f94aac720741ed5647ae0f73ce5a89c28ec93",
+  "source_commit": "5c289f55c57923ffb55c4f3fe74cae9bc1b46446",
+  "notes": "Author's final project for a SAS SQL class: cleans raw TSA claims data, joins with airport enplanement/boarding data, and runs summary PROC FREQ/PROC MEANS. Original reads an external CSV via proc import and joins against sq.claimsraw/sq.enplanement2017/sq.boarding2013_2016, which are built by an earlier step not included in the repo; this bundle substitutes small inline DATALINES tables with the same column shapes in their place, redirects ODS PDF output to the listing, and otherwise runs the author's PROC SQL cleaning/joining logic and PROC FREQ/PROC MEANS analysis unmodified."
+}
