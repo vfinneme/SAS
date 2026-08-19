@@ -1,0 +1,59 @@
+                                                    Claims Per Year
+
+                                                   The FREQ Procedure
+
+                                           Cumulative    Cumulative
+Incident_Date    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+2013                     3     27.27            3        27.27
+2014                     2     18.18            5        45.45
+2015                     2     18.18            7        63.64
+2016                     2     18.18            9        81.82
+2017                     2     18.18           11       100.00
+                                                      Claims in HI
+                                                    Claims Frequency
+
+                                                   The FREQ Procedure
+
+Claim Type                 Frequency
+-------------------------------------
+Passenger Property Loss            3
+Property Damage                    2
+Unknown                            1
+
+Claim Site         Frequency
+-----------------------------
+Checkpoint                 4
+Checked Baggage            2
+
+Disposition                  Frequency
+---------------------------------------
+Approved:Full                        3
+Approved:Contractor Claim            1
+Canceled                             1
+Denied                               1
+                                                      Claims in HI
+                                                     Cost Analysis
+
+                                                  The MEANS Procedure
+
+ Variable      Label               Mean     Minimum     Maximum         Sum
+ --------------------------------------------------------------------------
+ Close_Amount  Close Amount         227          75         512        1363
+ --------------------------------------------------------------------------
+
+                                       Claims by Airport vs. Enplanement/Boarding
+
+  Obs  Airport_Code                 Airport_Name           City  State  Year  Enplanement  TotalClaims  PctClaims
+    1  HNL           Honolulu International       Honolulu       HI     2014      5200000            1      0.00%
+    2  HNL           Honolulu International       Honolulu       HI     2015      5300000            1      0.00%
+    3  KOA           Kona International           Kailua-Kona    HI     2017      1980000            1      0.00%
+    4  LAX           Los Angeles International    Los Angeles    CA     2014     40500000            1      0.00%
+    5  LAX           Los Angeles International    Los Angeles    CA     2015     41200000            1      0.00%
+    6  LIH           Lihue Airport                Lihue          HI     2013      1300000            1      0.00%
+    7  OGG           Kahului Airport              Kahului        HI     2013      2900000            1      0.00%
+    8  OGG           Kahului Airport              Kahului        HI     2016      3080000            1      0.00%
+    9  SFO           San Francisco International  San Francisco  CA     2016     26500000            1      0.00%
+   10  SFO           San Francisco International  San Francisco  CA     2017     26900000            1      0.00%
+
+
